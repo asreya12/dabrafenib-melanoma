@@ -1,8 +1,20 @@
 ![Alvi Sreya — Bioinformatics, public health and education](assets/alvi-sreya.png)
 
-I’m **Alvi Sreya**, an MPH student in epidemiology and biostatistics and a UC Berkeley graduate in molecular and cell biology and psychology. I build tools for analyzing single-cell data and studying medicine. My latest project focuses on cancer drugs.
+I’m **Alvi Sreya**, an MPH student in epidemiology and biostatistics. I studied molecular and cell biology and psychology at UC Berkeley. I work with biomedical data and build tools for research and learning.
 
-[OpenSeq](projects/openseq.md) · [MCAT Review Hub](projects/mcat-review-hub.md) · [LinkedIn](https://www.linkedin.com/in/alvisreya/)
+[Melanoma analysis](https://github.com/asreya12/dabrafenib-melanoma) · [OpenSeq](projects/openseq.md) · [MCAT Review Hub](projects/mcat-review-hub.md) · [LinkedIn](https://www.linkedin.com/in/alvisreya/)
+
+## Dabrafenib response in melanoma
+
+I compared drug sensitivity across **45 melanoma cell lines**. Matching GDSC and DepMap records by model ID kept five cell lines that a name match would have missed.
+
+![Dabrafenib response across 37 BRAF and 8 NRAS melanoma cell lines. Median viability AUC was 0.550 and 0.964 respectively.](assets/dabrafenib.png)
+
+The BRAF group had a lower median viability AUC, indicating greater sensitivity in this screen. Responses overlapped, and the comparison cannot predict how a patient will respond.
+
+[Read the analysis](https://github.com/asreya12/dabrafenib-melanoma#readme) · [Open the notebook →](https://github.com/asreya12/dabrafenib-melanoma/blob/main/analysis.ipynb)
+
+`Python` `pandas` `Matplotlib` `Jupyter`
 
 ## OpenSeq
 
@@ -16,7 +28,7 @@ I co-built OpenSeq so researchers can explore single-cell RNA sequencing data an
 
 ## MCAT Review Hub
 
-**What should I review tomorrow?** I built this dashboard to answer that question after each practice exam. It pairs missed questions with targeted lessons and schedules each of 1,088 flashcards based on how well I remember the answer.
+**What should I review tomorrow?** I built this dashboard to answer that question after each practice exam. It connects missed questions to a library of 62 lessons and uses my recall ratings to schedule reviews across 1,088 flashcards.
 
 [See the review dashboard →](projects/mcat-review-hub.md)
 
