@@ -22,7 +22,9 @@ The BRAF group had a lower median viability AUC, indicating greater sensitivity 
 
 I co-built OpenSeq so researchers can explore single-cell RNA sequencing data and share how they reached a result. A researcher can select cells from the CELLxGENE Census, inspect clusters in an interactive plot, and export the settings behind the analysis alongside the figures.
 
-[View the cell map and workflow →](projects/openseq.md)
+[![OpenSeq dashboard with a map of nine cell clusters and a breakdown of cell types for a sample analysis](assets/openseq-dashboard.jpg)](projects/openseq.md)
+
+[Explore the project →](projects/openseq.md) · [Open dashboard](https://openseq.asreya12.chatgpt.site/) (authorized users only)
 
 `Python` `Scanpy` `FastAPI` `React` `Vite`
 
